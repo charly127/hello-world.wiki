@@ -1,3 +1,5 @@
+https://guides.github.com/activities/hello-world/
+
 <p>The <strong>Hello World</strong> project is a time-honored tradition in computer programming. It is a simple exercise that gets you started when learning something new. Let’s get started with GitHub!</p>
 
 <p><strong>You’ll learn how to:</strong></p>
